@@ -575,6 +575,7 @@ In this section, we use badges to indicate the targeted Vue version for each plu
 #### Helpers
 
 - [vite-plugin-react-click-to-component](https://github.com/ArnaudBarre/vite-plugin-react-click-to-component) - Uses Vite's launch middleware to enable alt+click to go to component.
+- [react-memory-leak-detector](https://github.com/mvladm14/react-memory-leak-detector) - Detects memory leaks in React components and hooks, in development and production, and emits leak events you can subscribe to.
 
 #### SSG
 
